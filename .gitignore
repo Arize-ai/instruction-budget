@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtualenvs
+venv/
+.venv/
+
+# OS
+.DS_Store
+
+# Local Claude Code state
+.claude/
+
+# Upstream paper repo — separate git repo (shallow clone). Re-clone if needed:
+#   git clone --depth 1 https://github.com/distyl-ai/IFScale ifscale-original
+ifscale-original/
+
+# Original IFScale paper PDF — download from arXiv (2507.11538) if needed
+analysis/2507.11538v1.pdf

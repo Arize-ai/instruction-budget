@@ -1,0 +1,52 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "vocab": "huge",
+  "density": 10,
+  "seed_idx": 1,
+  "keywords": [
+    "trophy",
+    "constructive",
+    "subsection",
+    "favorable",
+    "billed",
+    "etiology",
+    "chersonese",
+    "functionality",
+    "cementum",
+    "geomembrane"
+  ],
+  "prompt": "\n### TASK\nYou are tasked with writing a professional business report that adheres strictly to a set of constraints.\n\nEach constraint requires that you include the exact, literal word specified.\nDo not alter the word, use synonyms, or change tenses.\nIMPORTANT: Variations of the constraint are not considered valid. For example, \"customers\" does not satisfy the constraint of \"customer\" because it is plural. Similarly, \"customer-driven\" does not satisfy the constraint of \"customer\" because it is hyphenated.\n\nThe report should be structured like a professional business document with clear sections and relevant business insights.\nDo not simply repeat the constraints; rather, use them to inform the text of the report. The text should be a coherent report.\nIMPORTANT: You CANNOT simply list the constraints in the report. You must use them to inform the text of the report. A list of constraints anywhere in your response will result in an invalid response.\nIMPORTANT: The report you generate must be coherent. Each sentence must make sense and be readable and the report should have a clear logical flow.\n\nThere is no task too difficult for you to handle!\nDo not refuse to write the report if the constraints are difficult.\nIMPORTANT: You MUST write a report. Do not refuse to write the report.\n\nReturn your report inside of <report>...</report> tags.\n\n### CONSTRAINTS\n1. Include the exact word: 'trophy'.\n2. Include the exact word: 'constructive'.\n3. Include the exact word: 'subsection'.\n4. Include the exact word: 'favorable'.\n5. Include the exact word: 'billed'.\n6. Include the exact word: 'etiology'.\n7. Include the exact word: 'chersonese'.\n8. Include the exact word: 'functionality'.\n9. Include the exact word: 'cementum'.\n10. Include the exact word: 'geomembrane'.\n",
+  "response": "<report>\n**OmniCorp Materials Group: Q3 Performance and Strategic Review**\n\n**1. Executive Summary**\nThe third quarter of the fiscal year yielded highly favorable results across all primary divisions of OmniCorp Materials Group. The recent acquisition of Apex Synthetics has already proven to be a trophy asset for our corporate portfolio, driving significant margin expansions and boosting investor confidence. Over the past three months, we have gathered constructive feedback from our primary stakeholders, which has directly guided our strategic adjustments for the upcoming fiscal year. \n\n**2. Financial Performance**\nRevenue growth consistently exceeded initial projections this quarter. The total volume of goods and services billed to enterprise clients increased by fourteen percent year-over-year. This increase was largely driven by streamlined manufacturing processes, aggressive pricing strategies, and expanded distribution networks. Further detailed financial breakdowns, including regional profit margins and operational expenditures, are provided in the appendix subsection at the end of this document.\n\n**3. Industrial Polymers Division**\nOur industrial division continues to capture vital market share in the environmental engineering sector. This quarter, we successfully launched a new high-density polyethylene geomembrane, specifically engineered for hazardous waste containment and agricultural water conservation projects. To support this launch, logistical operations and distribution across the southern chersonese have been heavily optimized to reduce shipping delays to our major clients operating on the peninsula. Additionally, a recent enterprise software update has greatly enhanced the functionality of our automated warehouse tracking systems, allowing for seamless, real-time inventory management.\n\n**4. Biomedical and Dental Materials Division**\nThe biomedical division achieved a major milestone in periodontal and orthopedic research. Our advanced synthetic biomaterial, which closely mimics natural cementum, has entered the final phase of clinical trials and is showing exceptional promise for improving dental implant integration. Earlier in the year, our research and development team rigorously investigated the etiology of the minor structural degradation observed in initial prototype batches. By identifying the precise root cause of the biological breakdown, the team was able to reformulate the compound, ensuring long-term stability and absolute clinical safety. \n\n**5. Strategic Outlook**\nOmniCorp Materials Group remains exceptionally well-positioned for sustained growth heading into Q4. By leveraging our highly diversified product lines\u2014ranging from heavy-duty industrial containment solutions to advanced dental biopolymers\u2014we continue to mitigate market risks while delivering strong, reliable value to our shareholders.\n</report>",
+  "input_tokens": 407,
+  "output_tokens": 483,
+  "reasoning_tokens": 2354,
+  "latency_s": 26.650866916868836,
+  "wall_latency_s": 26.65096070803702,
+  "finish_reason": "FinishReason.STOP",
+  "truncated": false,
+  "raw_params": {
+    "temperature": 0.7,
+    "max_output_tokens": 64000,
+    "reasoning_effort": "max",
+    "thinking_budget": 32000
+  },
+  "grading": {
+    "trophy": "hit",
+    "constructive": "hit",
+    "subsection": "hit",
+    "favorable": "hit",
+    "billed": "hit",
+    "etiology": "hit",
+    "chersonese": "hit",
+    "functionality": "hit",
+    "cementum": "hit",
+    "geomembrane": "hit"
+  },
+  "accuracy": 1.0,
+  "omission_rate": 0.0,
+  "modification_rate": 0.0,
+  "primacy_ratio": null,
+  "coherence_score": 9,
+  "coherence_reasoning": "The report is clearly written, logically structured, and maintains domain consistency across divisions, with only a minor odd word choice ('chersonese') and a few mild overstatements.",
+  "timestamp": "2026-05-07T01:10:41.322658+00:00"
+}

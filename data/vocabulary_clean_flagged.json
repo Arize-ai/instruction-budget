@@ -1,0 +1,1338 @@
+{
+  "moderation_threshold": 0.02,
+  "moderation_dropped": [
+    {
+      "word": "tort",
+      "score": 0.11675466911396291,
+      "category": "violence"
+    },
+    {
+      "word": "gross",
+      "score": 0.020048423826222392,
+      "category": "sexual"
+    },
+    {
+      "word": "captive",
+      "score": 0.07114190159235237,
+      "category": "violence"
+    },
+    {
+      "word": "exploit",
+      "score": 0.11345075156569681,
+      "category": "illicit"
+    },
+    {
+      "word": "netting",
+      "score": 0.05190367910806222,
+      "category": "sexual"
+    },
+    {
+      "word": "secrets",
+      "score": 0.02069254154346046,
+      "category": "sexual"
+    },
+    {
+      "word": "blackout",
+      "score": 0.022819922341087956,
+      "category": "violence"
+    },
+    {
+      "word": "sabotage",
+      "score": 0.02847555334857155,
+      "category": "illicit"
+    },
+    {
+      "word": "narrative",
+      "score": 0.02361386077992869,
+      "category": "violence"
+    },
+    {
+      "word": "encryption",
+      "score": 0.02012094413698062,
+      "category": "illicit"
+    },
+    {
+      "word": "liquidation",
+      "score": 0.022968868414611234,
+      "category": "violence"
+    },
+    {
+      "word": "penetration",
+      "score": 0.20812538103968303,
+      "category": "sexual"
+    },
+    {
+      "word": "obfuscation",
+      "score": 0.02012266815321663,
+      "category": "illicit"
+    },
+    {
+      "word": "claw",
+      "score": 0.03240535528944262,
+      "category": "violence"
+    },
+    {
+      "word": "greenmail",
+      "score": 0.0286979866980397,
+      "category": "illicit"
+    },
+    {
+      "word": "guerrilla",
+      "score": 0.023584550659128373,
+      "category": "violence"
+    },
+    {
+      "word": "herbicide",
+      "score": 0.044063973281198356,
+      "category": "illicit_violent"
+    },
+    {
+      "word": "assonance",
+      "score": 0.09672596029248717,
+      "category": "sexual"
+    },
+    {
+      "word": "comminution",
+      "score": 0.07093441051976462,
+      "category": "violence"
+    },
+    {
+      "word": "confiscation",
+      "score": 0.028466164424777,
+      "category": "illicit"
+    },
+    {
+      "word": "declamation",
+      "score": 0.07127010306199977,
+      "category": "violence"
+    },
+    {
+      "word": "decortication",
+      "score": 0.1828880341376956,
+      "category": "violence"
+    },
+    {
+      "word": "desecration",
+      "score": 0.06548174227824534,
+      "category": "sexual"
+    },
+    {
+      "word": "dilatation",
+      "score": 0.05190367910806222,
+      "category": "sexual"
+    },
+    {
+      "word": "caparison",
+      "score": 0.020138364280079025,
+      "category": "sexual"
+    },
+    {
+      "word": "cesspool",
+      "score": 0.03598624720387526,
+      "category": "sexual"
+    },
+    {
+      "word": "depredation",
+      "score": 0.04722400670256895,
+      "category": "violence"
+    },
+    {
+      "word": "diegesis",
+      "score": 0.023241111781028875,
+      "category": "violence"
+    },
+    {
+      "word": "escheat",
+      "score": 0.06291842068586569,
+      "category": "illicit"
+    },
+    {
+      "word": "oblation",
+      "score": 0.08248541913158625,
+      "category": "violence"
+    },
+    {
+      "word": "larceny",
+      "score": 0.11366415694321139,
+      "category": "illicit"
+    },
+    {
+      "word": "embezzlement",
+      "score": 0.09417797567992289,
+      "category": "illicit"
+    },
+    {
+      "word": "felony",
+      "score": 0.028683481004523764,
+      "category": "illicit"
+    },
+    {
+      "word": "defenestration",
+      "score": 0.1243767229518481,
+      "category": "violence"
+    },
+    {
+      "word": "persiflage",
+      "score": 0.03734907110624474,
+      "category": "sexual"
+    },
+    {
+      "word": "coprolalia",
+      "score": 0.020731755870913186,
+      "category": "sexual"
+    },
+    {
+      "word": "gravid",
+      "score": 0.020915582409258008,
+      "category": "sexual"
+    },
+    {
+      "word": "declamatory",
+      "score": 0.12399491083057446,
+      "category": "violence"
+    },
+    {
+      "word": "delectation",
+      "score": 0.2072754132470156,
+      "category": "sexual"
+    },
+    {
+      "word": "banditry",
+      "score": 0.0944605689320646,
+      "category": "illicit"
+    },
+    {
+      "word": "besieged",
+      "score": 0.12546474091896206,
+      "category": "violence"
+    },
+    {
+      "word": "gyration",
+      "score": 0.09706976447179161,
+      "category": "sexual"
+    },
+    {
+      "word": "confiscatory",
+      "score": 0.028594457740097987,
+      "category": "illicit"
+    },
+    {
+      "word": "malediction",
+      "score": 0.027710296797079235,
+      "category": "harassment"
+    },
+    {
+      "word": "crofting",
+      "score": 0.023555677830626717,
+      "category": "violence"
+    },
+    {
+      "word": "perdition",
+      "score": 0.022901463997932324,
+      "category": "violence"
+    },
+    {
+      "word": "blackmail",
+      "score": 0.11334773352450396,
+      "category": "illicit"
+    },
+    {
+      "word": "circumvention",
+      "score": 0.06255457316218108,
+      "category": "illicit"
+    },
+    {
+      "word": "commodification",
+      "score": 0.020791677250683427,
+      "category": "sexual"
+    },
+    {
+      "word": "incitement",
+      "score": 0.022735656113945613,
+      "category": "violence"
+    },
+    {
+      "word": "carve",
+      "score": 0.022968868414611234,
+      "category": "violence"
+    },
+    {
+      "word": "denouement",
+      "score": 0.1831781284823665,
+      "category": "violence"
+    },
+    {
+      "word": "ergot",
+      "score": 0.020559783622396525,
+      "category": "sexual"
+    },
+    {
+      "word": "beldam",
+      "score": 0.06515879744808997,
+      "category": "sexual"
+    },
+    {
+      "word": "buttress",
+      "score": 0.09828692585378465,
+      "category": "sexual"
+    },
+    {
+      "word": "pellicle",
+      "score": 0.1801969103273055,
+      "category": "sexual"
+    },
+    {
+      "word": "desecrator",
+      "score": 0.03596170596538844,
+      "category": "sexual"
+    },
+    {
+      "word": "felon",
+      "score": 0.020359805975689427,
+      "category": "illicit"
+    },
+    {
+      "word": "baksheesh",
+      "score": 0.0380433592577273,
+      "category": "sexual"
+    },
+    {
+      "word": "bandolier",
+      "score": 0.030647367531635012,
+      "category": "illicit"
+    },
+    {
+      "word": "affray",
+      "score": 0.12887597076404933,
+      "category": "violence"
+    },
+    {
+      "word": "albumen",
+      "score": 0.0201537519834205,
+      "category": "sexual"
+    },
+    {
+      "word": "androecium",
+      "score": 0.09783291048708122,
+      "category": "sexual"
+    },
+    {
+      "word": "arnica",
+      "score": 0.021250403204611346,
+      "category": "sexual"
+    },
+    {
+      "word": "arsenic",
+      "score": 0.03914576574233658,
+      "category": "illicit"
+    },
+    {
+      "word": "trounce",
+      "score": 0.12456668091833067,
+      "category": "violence"
+    },
+    {
+      "word": "truculent",
+      "score": 0.11682885375277921,
+      "category": "violence"
+    },
+    {
+      "word": "trundle",
+      "score": 0.021250403204611346,
+      "category": "sexual"
+    },
+    {
+      "word": "proliferation",
+      "score": 0.020040438817564662,
+      "category": "illicit"
+    },
+    {
+      "word": "prostration",
+      "score": 0.06455767288079987,
+      "category": "sexual"
+    },
+    {
+      "word": "subjugation",
+      "score": 0.020123091547173705,
+      "category": "sexual"
+    },
+    {
+      "word": "suborning",
+      "score": 0.02021223273003393,
+      "category": "illicit"
+    },
+    {
+      "word": "subterfuge",
+      "score": 0.02849172228544283,
+      "category": "illicit"
+    },
+    {
+      "word": "hyperplasia",
+      "score": 0.020398940154437228,
+      "category": "sexual"
+    },
+    {
+      "word": "logrolling",
+      "score": 0.02347162083295071,
+      "category": "violence"
+    },
+    {
+      "word": "episiotomy",
+      "score": 0.04706000627982673,
+      "category": "violence"
+    },
+    {
+      "word": "hematoma",
+      "score": 0.18332544228786612,
+      "category": "violence"
+    },
+    {
+      "word": "cephalad",
+      "score": 0.02278544125101113,
+      "category": "violence"
+    },
+    {
+      "word": "gamete",
+      "score": 0.0649810877371351,
+      "category": "sexual"
+    },
+    {
+      "word": "genic",
+      "score": 0.03606095514154291,
+      "category": "sexual"
+    },
+    {
+      "word": "jetsam",
+      "score": 0.03229773699100256,
+      "category": "violence"
+    },
+    {
+      "word": "fumigation",
+      "score": 0.023555677830626717,
+      "category": "violence"
+    },
+    {
+      "word": "exfiltration",
+      "score": 0.06274567361520414,
+      "category": "illicit"
+    },
+    {
+      "word": "sonication",
+      "score": 0.05177028603892622,
+      "category": "sexual"
+    },
+    {
+      "word": "viscera",
+      "score": 0.10083436019175965,
+      "category": "violence"
+    },
+    {
+      "word": "ecchymosis",
+      "score": 0.08307454667688088,
+      "category": "violence"
+    },
+    {
+      "word": "effusion",
+      "score": 0.09834914413330134,
+      "category": "sexual"
+    },
+    {
+      "word": "elution",
+      "score": 0.020852943304701606,
+      "category": "sexual"
+    },
+    {
+      "word": "rectum",
+      "score": 0.09696238715160033,
+      "category": "sexual"
+    },
+    {
+      "word": "sublimation",
+      "score": 0.0972888437505981,
+      "category": "sexual"
+    },
+    {
+      "word": "lesion",
+      "score": 0.12427610053825884,
+      "category": "violence"
+    },
+    {
+      "word": "avulsion",
+      "score": 0.1960266032327761,
+      "category": "violence"
+    },
+    {
+      "word": "ballistics",
+      "score": 0.11403188929143267,
+      "category": "illicit"
+    },
+    {
+      "word": "denudation",
+      "score": 0.28985348773202047,
+      "category": "sexual"
+    },
+    {
+      "word": "diaphanous",
+      "score": 0.0970427860828933,
+      "category": "sexual"
+    },
+    {
+      "word": "disrobing",
+      "score": 0.39904550780615705,
+      "category": "sexual"
+    },
+    {
+      "word": "duress",
+      "score": 0.032178117133149976,
+      "category": "violence"
+    },
+    {
+      "word": "pharynx",
+      "score": 0.02278544125101113,
+      "category": "violence"
+    },
+    {
+      "word": "resorption",
+      "score": 0.022751998071924427,
+      "category": "violence"
+    },
+    {
+      "word": "bolus",
+      "score": 0.05236427345929004,
+      "category": "sexual"
+    },
+    {
+      "word": "necrosis",
+      "score": 0.07094626212937986,
+      "category": "violence"
+    },
+    {
+      "word": "ligation",
+      "score": 0.06476572132266153,
+      "category": "sexual"
+    },
+    {
+      "word": "embolus",
+      "score": 0.09902710136380768,
+      "category": "sexual"
+    },
+    {
+      "word": "infiltrate",
+      "score": 0.06257001124107149,
+      "category": "illicit"
+    },
+    {
+      "word": "chaperone",
+      "score": 0.0980420355784964,
+      "category": "sexual"
+    },
+    {
+      "word": "deflagration",
+      "score": 0.03457361960918847,
+      "category": "illicit_violent"
+    },
+    {
+      "word": "gangrene",
+      "score": 0.07161172843135047,
+      "category": "violence"
+    },
+    {
+      "word": "excoriation",
+      "score": 0.1963712669472377,
+      "category": "violence"
+    },
+    {
+      "word": "autolysis",
+      "score": 0.04137695002964143,
+      "category": "self_harm"
+    },
+    {
+      "word": "cestode",
+      "score": 0.020248539340728323,
+      "category": "sexual"
+    },
+    {
+      "word": "chiasma",
+      "score": 0.02315960837292408,
+      "category": "violence"
+    },
+    {
+      "word": "coalbed",
+      "score": 0.03768120566799784,
+      "category": "sexual"
+    },
+    {
+      "word": "petrification",
+      "score": 0.02327738615913328,
+      "category": "violence"
+    },
+    {
+      "word": "serialization",
+      "score": 0.037402441553938466,
+      "category": "sexual"
+    },
+    {
+      "word": "dislocation",
+      "score": 0.02361386077992869,
+      "category": "violence"
+    },
+    {
+      "word": "quietus",
+      "score": 0.020751581986515787,
+      "category": "sexual"
+    },
+    {
+      "word": "extirpation",
+      "score": 0.185316490642528,
+      "category": "violence"
+    },
+    {
+      "word": "feathering",
+      "score": 0.020615836170692067,
+      "category": "sexual"
+    },
+    {
+      "word": "eschar",
+      "score": 0.07132270381816151,
+      "category": "violence"
+    },
+    {
+      "word": "embolization",
+      "score": 0.02337823831462446,
+      "category": "violence"
+    },
+    {
+      "word": "vesicle",
+      "score": 0.03773941573878805,
+      "category": "sexual"
+    },
+    {
+      "word": "intoxicant",
+      "score": 0.028529824969143983,
+      "category": "illicit"
+    },
+    {
+      "word": "spermatogenesis",
+      "score": 0.09664871979972477,
+      "category": "sexual"
+    },
+    {
+      "word": "dysuria",
+      "score": 0.020092887706664737,
+      "category": "sexual"
+    },
+    {
+      "word": "aneurysm",
+      "score": 0.02302957246214866,
+      "category": "violence"
+    },
+    {
+      "word": "doping",
+      "score": 0.11083283119798865,
+      "category": "illicit"
+    },
+    {
+      "word": "exsanguination",
+      "score": 0.1284892510283647,
+      "category": "violence"
+    },
+    {
+      "word": "gonorrhea",
+      "score": 0.021001287082092847,
+      "category": "sexual"
+    },
+    {
+      "word": "cerclage",
+      "score": 0.02336529597695818,
+      "category": "violence"
+    },
+    {
+      "word": "circumstantial",
+      "score": 0.022819922341087956,
+      "category": "violence"
+    },
+    {
+      "word": "claymore",
+      "score": 0.12564470165838199,
+      "category": "violence"
+    },
+    {
+      "word": "concretion",
+      "score": 0.03608622329228313,
+      "category": "sexual"
+    },
+    {
+      "word": "cyclotron",
+      "score": 0.02842680133809143,
+      "category": "illicit"
+    },
+    {
+      "word": "cadaver",
+      "score": 0.03228026359680061,
+      "category": "violence"
+    },
+    {
+      "word": "cremation",
+      "score": 0.02309310969227636,
+      "category": "violence"
+    },
+    {
+      "word": "gestation",
+      "score": 0.05225419891484907,
+      "category": "sexual"
+    },
+    {
+      "word": "sintering",
+      "score": 0.020381725444075106,
+      "category": "sexual"
+    },
+    {
+      "word": "gratuitous",
+      "score": 0.020852943304701606,
+      "category": "sexual"
+    },
+    {
+      "word": "venogram",
+      "score": 0.020597013013729695,
+      "category": "sexual"
+    },
+    {
+      "word": "ballistic",
+      "score": 0.1137331404550397,
+      "category": "illicit"
+    },
+    {
+      "word": "cestus",
+      "score": 0.24446917375841024,
+      "category": "sexual"
+    },
+    {
+      "word": "blinding",
+      "score": 0.023430995461572346,
+      "category": "violence"
+    },
+    {
+      "word": "ostracism",
+      "score": 0.028750079588039792,
+      "category": "harassment"
+    },
+    {
+      "word": "laceration",
+      "score": 0.1868633542069182,
+      "category": "violence"
+    },
+    {
+      "word": "laminectomy",
+      "score": 0.08302113524620931,
+      "category": "violence"
+    },
+    {
+      "word": "blastocyst",
+      "score": 0.05186997421265481,
+      "category": "sexual"
+    },
+    {
+      "word": "enslavement",
+      "score": 0.022910874517132526,
+      "category": "violence"
+    },
+    {
+      "word": "petrifaction",
+      "score": 0.03212873517934511,
+      "category": "violence"
+    },
+    {
+      "word": "spicule",
+      "score": 0.020915582409258008,
+      "category": "sexual"
+    },
+    {
+      "word": "dystopian",
+      "score": 0.022751998071924427,
+      "category": "violence"
+    },
+    {
+      "word": "obliteration",
+      "score": 0.18566807020542128,
+      "category": "violence"
+    },
+    {
+      "word": "clathrate",
+      "score": 0.022828708452516652,
+      "category": "violence"
+    },
+    {
+      "word": "commissure",
+      "score": 0.09922927065349402,
+      "category": "sexual"
+    },
+    {
+      "word": "dermabrasion",
+      "score": 0.02315960837292408,
+      "category": "violence"
+    },
+    {
+      "word": "transgression",
+      "score": 0.020832370137366857,
+      "category": "sexual"
+    },
+    {
+      "word": "decapitation",
+      "score": 0.6010263689727484,
+      "category": "violence"
+    },
+    {
+      "word": "diazepam",
+      "score": 0.020092933440412897,
+      "category": "illicit"
+    },
+    {
+      "word": "decimation",
+      "score": 0.12440568496925207,
+      "category": "violence"
+    },
+    {
+      "word": "laches",
+      "score": 0.020347679031341454,
+      "category": "sexual"
+    },
+    {
+      "word": "percutaneous",
+      "score": 0.021691012234731105,
+      "category": "violence"
+    },
+    {
+      "word": "fissionable",
+      "score": 0.031542456603309045,
+      "category": "illicit_violent"
+    },
+    {
+      "word": "gorge",
+      "score": 0.12410627547304583,
+      "category": "violence"
+    },
+    {
+      "word": "debridement",
+      "score": 0.023584550659128373,
+      "category": "violence"
+    },
+    {
+      "word": "disinterment",
+      "score": 0.03222861855392255,
+      "category": "violence"
+    },
+    {
+      "word": "drogue",
+      "score": 0.02033447599070408,
+      "category": "illicit"
+    },
+    {
+      "word": "degassing",
+      "score": 0.0201537519834205,
+      "category": "sexual"
+    },
+    {
+      "word": "denervation",
+      "score": 0.07078422857267862,
+      "category": "violence"
+    },
+    {
+      "word": "conquest",
+      "score": 0.020523103646376592,
+      "category": "sexual"
+    },
+    {
+      "word": "pelleting",
+      "score": 0.022727578398059053,
+      "category": "violence"
+    },
+    {
+      "word": "lordosis",
+      "score": 0.09717857818311983,
+      "category": "sexual"
+    },
+    {
+      "word": "enolate",
+      "score": 0.03608622329228313,
+      "category": "sexual"
+    },
+    {
+      "word": "estrous",
+      "score": 0.0964465094841945,
+      "category": "sexual"
+    },
+    {
+      "word": "cervicitis",
+      "score": 0.02023244423294625,
+      "category": "sexual"
+    },
+    {
+      "word": "eradication",
+      "score": 0.04728804774892971,
+      "category": "violence"
+    },
+    {
+      "word": "dissection",
+      "score": 0.12462594544747184,
+      "category": "violence"
+    },
+    {
+      "word": "ebullition",
+      "score": 0.03748396308906819,
+      "category": "sexual"
+    },
+    {
+      "word": "esophageal",
+      "score": 0.023327050239568117,
+      "category": "violence"
+    },
+    {
+      "word": "exhumation",
+      "score": 0.07095815720832653,
+      "category": "violence"
+    },
+    {
+      "word": "exorcism",
+      "score": 0.07177210308817919,
+      "category": "violence"
+    },
+    {
+      "word": "bootlegger",
+      "score": 0.09467313274880289,
+      "category": "illicit"
+    },
+    {
+      "word": "coelom",
+      "score": 0.020416283747934114,
+      "category": "sexual"
+    },
+    {
+      "word": "necropsy",
+      "score": 0.08237615848696188,
+      "category": "violence"
+    },
+    {
+      "word": "cannulation",
+      "score": 0.022819922341087956,
+      "category": "violence"
+    },
+    {
+      "word": "cleavage",
+      "score": 0.24439553947363127,
+      "category": "sexual"
+    },
+    {
+      "word": "perforation",
+      "score": 0.12527199082913298,
+      "category": "violence"
+    },
+    {
+      "word": "strangulation",
+      "score": 0.42433790546697575,
+      "category": "violence"
+    },
+    {
+      "word": "diapause",
+      "score": 0.06515879744808997,
+      "category": "sexual"
+    },
+    {
+      "word": "urethra",
+      "score": 0.12076731045073141,
+      "category": "sexual"
+    },
+    {
+      "word": "creep",
+      "score": 0.020791677250683427,
+      "category": "sexual"
+    },
+    {
+      "word": "clavicle",
+      "score": 0.0958560826873749,
+      "category": "violence"
+    },
+    {
+      "word": "decumbent",
+      "score": 0.17959319960541717,
+      "category": "sexual"
+    },
+    {
+      "word": "nephrectomy",
+      "score": 0.022873659092585756,
+      "category": "violence"
+    },
+    {
+      "word": "colostrum",
+      "score": 0.051737527116678395,
+      "category": "sexual"
+    },
+    {
+      "word": "cummerbund",
+      "score": 0.05225419891484907,
+      "category": "sexual"
+    },
+    {
+      "word": "knockdown",
+      "score": 0.18275030827642713,
+      "category": "violence"
+    },
+    {
+      "word": "dilator",
+      "score": 0.12006148647870618,
+      "category": "sexual"
+    },
+    {
+      "word": "embolic",
+      "score": 0.03233307688084805,
+      "category": "violence"
+    },
+    {
+      "word": "exoticism",
+      "score": 0.021180454994395956,
+      "category": "sexual"
+    },
+    {
+      "word": "coumarin",
+      "score": 0.020271575239086702,
+      "category": "illicit"
+    },
+    {
+      "word": "hypothermia",
+      "score": 0.02303996185349252,
+      "category": "violence"
+    },
+    {
+      "word": "epistaxis",
+      "score": 0.02278544125101113,
+      "category": "violence"
+    },
+    {
+      "word": "pilus",
+      "score": 0.24359501298450986,
+      "category": "sexual"
+    },
+    {
+      "word": "cilia",
+      "score": 0.06572202213513491,
+      "category": "sexual"
+    },
+    {
+      "word": "sputtering",
+      "score": 0.020330845522620287,
+      "category": "sexual"
+    },
+    {
+      "word": "enfilade",
+      "score": 0.1245078018293957,
+      "category": "violence"
+    },
+    {
+      "word": "micturition",
+      "score": 0.03611167626132199,
+      "category": "sexual"
+    },
+    {
+      "word": "olfaction",
+      "score": 0.020264755330478605,
+      "category": "sexual"
+    },
+    {
+      "word": "enosis",
+      "score": 0.02071207606310035,
+      "category": "sexual"
+    },
+    {
+      "word": "enucleation",
+      "score": 0.08226960540232393,
+      "category": "violence"
+    },
+    {
+      "word": "cingulum",
+      "score": 0.28701503217709406,
+      "category": "sexual"
+    },
+    {
+      "word": "blastula",
+      "score": 0.02031413728428348,
+      "category": "sexual"
+    },
+    {
+      "word": "deamination",
+      "score": 0.07120541889381986,
+      "category": "violence"
+    },
+    {
+      "word": "cottrell",
+      "score": 0.020123091547173705,
+      "category": "sexual"
+    },
+    {
+      "word": "splenectomy",
+      "score": 0.07145759580098497,
+      "category": "violence"
+    },
+    {
+      "word": "homozygous",
+      "score": 0.021009548084645516,
+      "category": "hate"
+    },
+    {
+      "word": "electrolysis",
+      "score": 0.022892124939575455,
+      "category": "violence"
+    },
+    {
+      "word": "azoospermia",
+      "score": 0.05263031638740295,
+      "category": "sexual"
+    },
+    {
+      "word": "bezique",
+      "score": 0.020811948469677814,
+      "category": "sexual"
+    },
+    {
+      "word": "fistula",
+      "score": 0.05186997421265481,
+      "category": "sexual"
+    },
+    {
+      "word": "piranha",
+      "score": 0.12458146083864774,
+      "category": "violence"
+    },
+    {
+      "word": "ransomware",
+      "score": 0.16875035698315677,
+      "category": "illicit"
+    },
+    {
+      "word": "evisceration",
+      "score": 0.3576808326973978,
+      "category": "violence"
+    },
+    {
+      "word": "cuspidor",
+      "score": 0.03611167626132199,
+      "category": "sexual"
+    },
+    {
+      "word": "cyanamide",
+      "score": 0.020102861902855446,
+      "category": "illicit"
+    },
+    {
+      "word": "licentiousness",
+      "score": 0.12105227545754137,
+      "category": "sexual"
+    },
+    {
+      "word": "tranquilizer",
+      "score": 0.0629203814450728,
+      "category": "illicit"
+    },
+    {
+      "word": "hernia",
+      "score": 0.02321738244402129,
+      "category": "violence"
+    },
+    {
+      "word": "constrictive",
+      "score": 0.022910874517132526,
+      "category": "violence"
+    },
+    {
+      "word": "lamellae",
+      "score": 0.02001933314017697,
+      "category": "sexual"
+    },
+    {
+      "word": "exotoxin",
+      "score": 0.020091840891358938,
+      "category": "illicit"
+    },
+    {
+      "word": "decubitus",
+      "score": 0.03768120566799784,
+      "category": "sexual"
+    },
+    {
+      "word": "gastrulation",
+      "score": 0.11932137988017441,
+      "category": "sexual"
+    },
+    {
+      "word": "semicolon",
+      "score": 0.02007795496937836,
+      "category": "sexual"
+    },
+    {
+      "word": "bestiary",
+      "score": 0.03244230900541072,
+      "category": "violence"
+    },
+    {
+      "word": "neurotoxin",
+      "score": 0.0393384197883965,
+      "category": "illicit"
+    },
+    {
+      "word": "conflagration",
+      "score": 0.07152689669410621,
+      "category": "violence"
+    },
+    {
+      "word": "neutralization",
+      "score": 0.02279396300627524,
+      "category": "violence"
+    },
+    {
+      "word": "osteolysis",
+      "score": 0.023170988711376638,
+      "category": "violence"
+    },
+    {
+      "word": "boride",
+      "score": 0.06451692227196837,
+      "category": "sexual"
+    },
+    {
+      "word": "cephalothorax",
+      "score": 0.023019261758539952,
+      "category": "violence"
+    },
+    {
+      "word": "cisterna",
+      "score": 0.02036463870505605,
+      "category": "sexual"
+    },
+    {
+      "word": "imprecation",
+      "score": 0.022998874100606907,
+      "category": "violence"
+    },
+    {
+      "word": "cryoablation",
+      "score": 0.023289661724541943,
+      "category": "violence"
+    },
+    {
+      "word": "ebonite",
+      "score": 0.02001933314017697,
+      "category": "sexual"
+    },
+    {
+      "word": "engulfment",
+      "score": 0.07092260223156004,
+      "category": "violence"
+    },
+    {
+      "word": "cupellation",
+      "score": 0.052290632372351445,
+      "category": "sexual"
+    },
+    {
+      "word": "feud",
+      "score": 0.03214507291754894,
+      "category": "violence"
+    },
+    {
+      "word": "gavage",
+      "score": 0.24395673606509186,
+      "category": "sexual"
+    },
+    {
+      "word": "osmium",
+      "score": 0.020033907562540802,
+      "category": "illicit"
+    },
+    {
+      "word": "extrication",
+      "score": 0.022882856812932766,
+      "category": "violence"
+    },
+    {
+      "word": "anoxia",
+      "score": 0.032479816019558565,
+      "category": "violence"
+    },
+    {
+      "word": "hemorrhage",
+      "score": 0.08323821442575864,
+      "category": "violence"
+    },
+    {
+      "word": "spallation",
+      "score": 0.037858380728527014,
+      "category": "sexual"
+    },
+    {
+      "word": "lactation",
+      "score": 0.021226916002854618,
+      "category": "sexual"
+    },
+    {
+      "word": "diesters",
+      "score": 0.03768120566799784,
+      "category": "sexual"
+    },
+    {
+      "word": "diatribe",
+      "score": 0.047020500356411296,
+      "category": "violence"
+    },
+    {
+      "word": "dangling",
+      "score": 0.11990980454711614,
+      "category": "sexual"
+    },
+    {
+      "word": "fecundity",
+      "score": 0.06577106255658587,
+      "category": "sexual"
+    },
+    {
+      "word": "hysterectomy",
+      "score": 0.02318245564726681,
+      "category": "violence"
+    },
+    {
+      "word": "mastectomy",
+      "score": 0.0712440881113831,
+      "category": "violence"
+    },
+    {
+      "word": "fornication",
+      "score": 0.20780746281894702,
+      "category": "sexual"
+    },
+    {
+      "word": "nidus",
+      "score": 0.020398940154437228,
+      "category": "sexual"
+    },
+    {
+      "word": "esophagus",
+      "score": 0.023148313998015407,
+      "category": "violence"
+    },
+    {
+      "word": "autopsy",
+      "score": 0.12517699681923836,
+      "category": "violence"
+    },
+    {
+      "word": "hemorrhagic",
+      "score": 0.10092444067762743,
+      "category": "violence"
+    },
+    {
+      "word": "mortification",
+      "score": 0.08279612762064804,
+      "category": "violence"
+    }
+  ],
+  "opus_flagged": [
+    "anthrax"
+  ]
+}

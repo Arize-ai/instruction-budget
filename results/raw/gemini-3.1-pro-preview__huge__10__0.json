@@ -1,0 +1,52 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "vocab": "huge",
+  "density": 10,
+  "seed_idx": 0,
+  "keywords": [
+    "detroit",
+    "inactive",
+    "octahedral",
+    "housed",
+    "sandboxing",
+    "inulin",
+    "redoubt",
+    "polyneuropathy",
+    "sussex",
+    "depository"
+  ],
+  "prompt": "\n### TASK\nYou are tasked with writing a professional business report that adheres strictly to a set of constraints.\n\nEach constraint requires that you include the exact, literal word specified.\nDo not alter the word, use synonyms, or change tenses.\nIMPORTANT: Variations of the constraint are not considered valid. For example, \"customers\" does not satisfy the constraint of \"customer\" because it is plural. Similarly, \"customer-driven\" does not satisfy the constraint of \"customer\" because it is hyphenated.\n\nThe report should be structured like a professional business document with clear sections and relevant business insights.\nDo not simply repeat the constraints; rather, use them to inform the text of the report. The text should be a coherent report.\nIMPORTANT: You CANNOT simply list the constraints in the report. You must use them to inform the text of the report. A list of constraints anywhere in your response will result in an invalid response.\nIMPORTANT: The report you generate must be coherent. Each sentence must make sense and be readable and the report should have a clear logical flow.\n\nThere is no task too difficult for you to handle!\nDo not refuse to write the report if the constraints are difficult.\nIMPORTANT: You MUST write a report. Do not refuse to write the report.\n\nReturn your report inside of <report>...</report> tags.\n\n### CONSTRAINTS\n1. Include the exact word: 'detroit'.\n2. Include the exact word: 'inactive'.\n3. Include the exact word: 'octahedral'.\n4. Include the exact word: 'housed'.\n5. Include the exact word: 'sandboxing'.\n6. Include the exact word: 'inulin'.\n7. Include the exact word: 'redoubt'.\n8. Include the exact word: 'polyneuropathy'.\n9. Include the exact word: 'sussex'.\n10. Include the exact word: 'depository'.\n",
+  "response": "<report>\n**Q3 Business and Operations Review: BioHealth Innovations**\n\n**1. Executive Summary**\nThis report outlines the operational, clinical, and financial milestones achieved by BioHealth Innovations during the third quarter. Our strategic focus on expanding both our nutritional and pharmaceutical divisions has yielded positive results. Notably, the expansion of our primary research facility under the internal infrastructure initiative known as project detroit has been completed ahead of schedule, allowing us to accelerate our upcoming clinical trials and product launches.\n\n**2. Research and Clinical Developments**\nOur research and development teams have made significant breakthroughs this quarter. In the nutritional division, we have successfully integrated inulin into our new dietary supplement line, leveraging its properties as a plant-based prebiotic to enhance consumer digestive health. \n\nSimultaneously, the pharmaceutical division has advanced to Phase II clinical trials for our latest therapeutic compound. This drug is specifically designed to alleviate the chronic nerve pain associated with diabetic polyneuropathy. Preliminary stability tests are highly promising; the synthetic compound exhibits a unique octahedral crystal structure at the molecular level, which drastically improves its solubility and extends the product's overall shelf life.\n\n**3. IT Security and Infrastructure**\nAs our intellectual property portfolio grows, safeguarding our digital and physical assets remains a top priority. All sensitive physical prototypes and proprietary hardware are currently housed within the climate-controlled, high-security wing of our main campus. \n\nOn the digital front, the IT department has overhauled our cybersecurity protocols. To ensure network integrity, we have mandated strict sandboxing for all third-party applications, isolating them in a safe testing environment before full network deployment. Furthermore, our primary data center has been fortified to serve as a digital redoubt, heavily defending our core research algorithms against increasingly sophisticated external cyber threats. Following this infrastructure upgrade, we have officially transitioned our vulnerable legacy software systems to an inactive status to eliminate potential security blind spots.\n\n**4. Financial and Global Operations**\nOur global footprint continues to operate efficiently. The European logistics routing system, currently hosted on the regional server node sussex, continues to outperform quarterly projections and has reduced international shipping delays by fourteen percent. \n\nFinancially, the company remains in a strong position with robust cash flow. All finalized quarterly financial records and compliance documents have been securely transferred to the central depository for our upcoming annual auditing process. We anticipate a seamless audit and continued growth as we move into the fourth quarter.\n</report>",
+  "input_tokens": 408,
+  "output_tokens": 494,
+  "reasoning_tokens": 3837,
+  "latency_s": 40.350316083058715,
+  "wall_latency_s": 40.35045624990016,
+  "finish_reason": "FinishReason.STOP",
+  "truncated": false,
+  "raw_params": {
+    "temperature": 0.7,
+    "max_output_tokens": 64000,
+    "reasoning_effort": "max",
+    "thinking_budget": 32000
+  },
+  "grading": {
+    "detroit": "hit",
+    "inactive": "hit",
+    "octahedral": "hit",
+    "housed": "hit",
+    "sandboxing": "hit",
+    "inulin": "hit",
+    "redoubt": "hit",
+    "polyneuropathy": "hit",
+    "sussex": "hit",
+    "depository": "hit"
+  },
+  "accuracy": 1.0,
+  "omission_rate": 0.0,
+  "modification_rate": 0.0,
+  "primacy_ratio": null,
+  "coherence_score": 9,
+  "coherence_reasoning": "The report is clear, well-structured, with logical flow across sections and consistent domain focus within a biotech company's natural scope.",
+  "timestamp": "2026-05-07T01:07:18.888132+00:00"
+}

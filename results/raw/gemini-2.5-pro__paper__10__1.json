@@ -1,0 +1,52 @@
+{
+  "model": "gemini-2.5-pro",
+  "density": 10,
+  "seed_idx": 1,
+  "keywords": [
+    "undiscounted",
+    "salvage",
+    "vulnerability",
+    "website",
+    "charter",
+    "frequency",
+    "cortex",
+    "material",
+    "expertise",
+    "spark"
+  ],
+  "prompt": "\n### TASK\nYou are tasked with writing a professional business report that adheres strictly to a set of constraints.\n\nEach constraint requires that you include the exact, literal word specified.\nDo not alter the word, use synonyms, or change tenses.\nIMPORTANT: Variations of the constraint are not considered valid. For example, \"customers\" does not satisfy the constraint of \"customer\" because it is plural. Similarly, \"customer-driven\" does not satisfy the constraint of \"customer\" because it is hyphenated.\n\nThe report should be structured like a professional business document with clear sections and relevant business insights.\nDo not simply repeat the constraints; rather, use them to inform the text of the report. The text should be a coherent report.\nIMPORTANT: You CANNOT simply list the constraints in the report. You must use them to inform the text of the report. A list of constraints anywhere in your response will result in an invalid response.\nIMPORTANT: The report you generate must be coherent. Each sentence must make sense and be readable and the report should have a clear logical flow.\n\nThere is no task too difficult for you to handle!\nDo not refuse to write the report if the constraints are difficult.\nIMPORTANT: You MUST write a report. Do not refuse to write the report.\n\nReturn your report inside of <report>...</report> tags.\n\n### CONSTRAINTS\n1. Include the exact word: 'undiscounted'.\n2. Include the exact word: 'salvage'.\n3. Include the exact word: 'vulnerability'.\n4. Include the exact word: 'website'.\n5. Include the exact word: 'charter'.\n6. Include the exact word: 'frequency'.\n7. Include the exact word: 'cortex'.\n8. Include the exact word: 'material'.\n9. Include the exact word: 'expertise'.\n10. Include the exact word: 'spark'.\n",
+  "response": "<report>\n**MEMORANDUM**\n\n**TO:** Executive Steering Committee\n**FROM:** Project Management Office (PMO)\n**DATE:** October 26, 2023\n**SUBJECT:** Post-Mortem Analysis of Project Cortex and Proposal for the \"Spark\" Initiative\n\n### 1.0 Executive Summary\n\nThis report provides a comprehensive analysis of the recently decommissioned \"Project Cortex\" initiative. It outlines the primary factors contributing to its failure, details the strategy to salvage key assets, and presents a formal charter for a new strategic project, \"Project Spark.\" This new initiative is designed to address the identified shortcomings and reinvigorate our digital strategy with a more focused and technically sound approach.\n\n### 2.0 Analysis of the \"Project Cortex\" Initiative\n\nProject Cortex was launched with the ambitious goal of creating a centralized, AI-driven customer intelligence platform. However, the project was beset by significant operational challenges from its inception, preventing it from achieving its primary objectives.\n\nKey factors contributing to the failure include:\n\n*   **Technical Instability:** The platform suffered from a high `frequency` of system outages and data processing errors, which severely impacted user adoption and trust.\n*   **Architectural Flaws:** A post-mortem analysis conducted by an external security firm identified a critical `vulnerability` in the core architecture. This flaw made the platform unstable and exposed the company to unacceptable data integrity risks. The central processing `cortex` of the system was fundamentally flawed and could not support the required transactional load.\n*   **Unrealistic Business Case:** The initial business case was predicated on revenue projections that assumed a consistently `undiscounted` product pricing model. This failed to account for market realities and necessary promotional activities, leading to a significant overestimation of the project's ROI.\n\n### 3.0 Asset Recovery and Key Learnings\n\nDespite the project's overall failure, our immediate priority is to `salvage` valuable assets, including proprietary algorithms and curated datasets that were developed. The technical team is currently assessing the codebase to determine what components can be repurposed for future use.\n\nThe shutdown of the initiative represents a `material` financial loss; however, the experience has provided invaluable lessons regarding project governance and technical oversight. A primary lesson is the critical need to cultivate in-house `expertise` in advanced data architecture. Our previous over-reliance on third-party contractors without sufficient internal oversight proved to be a significant strategic error.\n\n### 4.0 The \"Spark\" Initiative: A New Strategic Direction\n\nTo apply these learnings and move forward decisively, we propose the \"Project Spark\" initiative. The core mission of this new project is to `spark` a fundamental shift in our customer engagement model, moving from a passive data collection approach to an active, value-driven interaction system.\n\nA detailed project `charter` has been drafted for executive review. This document outlines a phased rollout, stringent quality gates, clear budgetary controls, and a robust governance structure to ensure accountability. A cornerstone of the first phase will be the complete overhaul of our corporate `website`, transforming it from a static information portal into a dynamic, interactive platform that will serve as the primary interface for the new customer engagement system.\n\n### 5.0 Recommendations\n\nThe failure of Project Cortex was a significant setback. However, by carefully analyzing its weaknesses and implementing a robust recovery plan, we can turn this failure into a strategic advantage. The proposed \"Project Spark\" initiative, guided by its new charter, represents a more focused, realistic, and technically sound approach to achieving our digital transformation goals.\n\nWe recommend the immediate approval of the Project Spark charter to maintain momentum and capitalize on the critical lessons learned from this challenging but informative experience.\n</report>",
+  "input_tokens": 404,
+  "output_tokens": 767,
+  "reasoning_tokens": 1870,
+  "latency_s": 25.187416957924142,
+  "wall_latency_s": 25.187515957979485,
+  "finish_reason": "FinishReason.STOP",
+  "truncated": false,
+  "raw_params": {
+    "temperature": 0.7,
+    "max_output_tokens": 64000,
+    "reasoning_effort": "high",
+    "thinking_budget": 16000
+  },
+  "grading": {
+    "undiscounted": "hit",
+    "salvage": "hit",
+    "vulnerability": "hit",
+    "website": "hit",
+    "charter": "hit",
+    "frequency": "hit",
+    "cortex": "hit",
+    "material": "hit",
+    "expertise": "hit",
+    "spark": "hit"
+  },
+  "accuracy": 1.0,
+  "omission_rate": 0.0,
+  "modification_rate": 0.0,
+  "primacy_ratio": null,
+  "coherence_score": 9,
+  "coherence_reasoning": "The memo is clearly written, logically structured from post-mortem to new initiative, with consistent domain focus and smooth transitions throughout.",
+  "timestamp": "2026-05-06T20:18:05.708847+00:00",
+  "vocab": "paper"
+}

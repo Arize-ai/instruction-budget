@@ -1,0 +1,73 @@
+{
+  "pulled_at": "2026-05-08T00:17:03.849030+00:00",
+  "n_spans_total": 3487,
+  "n_llm_spans": 2345,
+  "grand_total_usd": 209.18948480499998,
+  "grand_total_input_tokens": 27501582,
+  "grand_total_output_tokens": 12130884,
+  "per_model": [
+    {
+      "model": "claude-opus-4-7",
+      "n_calls": 1326,
+      "cost_total_usd": 121.816025,
+      "cost_prompt_usd": 67.22635,
+      "cost_completion_usd": 54.589675,
+      "input_tokens": 13445270,
+      "output_tokens": 2183587
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "n_calls": 92,
+      "cost_total_usd": 37.511359,
+      "cost_prompt_usd": 17.253109,
+      "cost_completion_usd": 20.25825,
+      "input_tokens": 3625265,
+      "output_tokens": 1686048
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "n_calls": 120,
+      "cost_total_usd": 23.640098000000002,
+      "cost_prompt_usd": 14.609306,
+      "cost_completion_usd": 9.030792,
+      "input_tokens": 7304653,
+      "output_tokens": 4484885
+    },
+    {
+      "model": "claude-sonnet-4-20250514",
+      "n_calls": 250,
+      "cost_total_usd": 15.447243,
+      "cost_prompt_usd": 2.644803,
+      "cost_completion_usd": 12.80244,
+      "input_tokens": 881601,
+      "output_tokens": 853496
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "n_calls": 251,
+      "cost_total_usd": 6.1027575,
+      "cost_prompt_usd": 1.1403875,
+      "cost_completion_usd": 4.96237,
+      "input_tokens": 912310,
+      "output_tokens": 1568251
+    },
+    {
+      "model": "gpt-4.1-2025-04-14",
+      "n_calls": 250,
+      "cost_total_usd": 3.455828,
+      "cost_prompt_usd": 1.527828,
+      "cost_completion_usd": 1.928,
+      "input_tokens": 763914,
+      "output_tokens": 241000
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "n_calls": 56,
+      "cost_total_usd": 1.216174305,
+      "cost_prompt_usd": 0.247327515,
+      "cost_completion_usd": 0.96884679,
+      "input_tokens": 568569,
+      "output_tokens": 1113617
+    }
+  ]
+}

@@ -20,8 +20,8 @@ venv/
 # Local Claude Code state
 .claude/
 
-# Upstream paper repo — separate git repo (shallow clone). Re-clone if needed:
-#   git clone --depth 1 https://github.com/distyl-ai/IFScale ifscale-original
+# Upstream paper repo — separate git repo. Re-clone if needed:
+#   git clone --depth 1 https://github.com/distylai/distylai.github.io.git ifscale-original
 ifscale-original/
 
 # Original IFScale paper PDF — download from arXiv (2507.11538) if needed
